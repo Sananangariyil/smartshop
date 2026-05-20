@@ -1,0 +1,83 @@
+.loginpage{
+  background-image: url("product.webp");
+  background-size: cover;
+  background-position: center;
+}
+
+.formdiv{
+  background: rgba(12, 11, 11, 0.548);
+  border-radius: 10px;
+}
+
+.maindiv{
+  background-image: url('darkmode.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100%;
+}
+
+.navmain{
+  /* background: transparent !important; */
+  background-color: rgba(0, 0, 0, 0.384);
+  position: absolute;
+  width: 100%;
+  /* top: 0;
+  left: 0; */
+  /* z-index: 1000; */
+}
+
+
+.navbar-brand{
+  font-weight: bold;
+  font-size: 40px;
+  color: goldenrod;
+  font-family: Arial, Helvetica, sans-serif;
+  font-style: italic;
+}
+
+.nav-link{
+  font-size: 18px;
+  margin-left: 20px;
+}
+
+
+@media (max-width:768px){
+
+  .navbar-brand{
+    font-size:18px;
+  }
+
+  .nav-link{
+    margin-left:0;
+    padding:10px 0;
+  }
+
+}
+
+.formdesign{
+  background: rgba(17, 17, 17, 0.651);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+
+.registerbtn{
+  width:200px;
+  font-weight:600;
+  background-color: green;
+}
+
+.custom-dropdown .dropdown-menu {
+  background-color: black !important;
+}
+
+.custom-dropdown .dropdown-item {
+  color: white !important;
+}
+
+.custom-dropdown .dropdown-item:hover {
+  background-color: #222 !important;
+  color: blue !important;
+}
